@@ -1,56 +1,60 @@
 <p align="center">
   <a href="https://github.com/Crepper1123">
-    <img src="./assets/profile-banner.svg" alt="Crepper1123，在移动开发与 AI Agent 之间，持续学习，也持续构建。" width="1200">
+    <img src="./assets/profile-banner.png" alt="Crepper1123，Web / 微信小程序 / Android / AI Agent" width="1200">
   </a>
 </p>
 
-## 你好，我是 Crepper1123
+## 关于我
 
-关注 **AI Agent 与移动开发**。我喜欢把学到的东西放进真实项目里：从 Java / Android 应用到 C++ 基础练习，也在持续补齐 Agent 设计与工程化能力。
+我是 **Crepper1123**，专注于 **Web、微信小程序与 Android 多端开发**，参与建设荆州水韵水务系统。
 
-- 最近完成：Hugging Face Agents Course，Unit 1: Foundations of Agents
-- 正在实践：Android 应用开发、地图定位与导航、AI Agent 基础
-- 长期习惯：用代码记录学习，用小项目验证想法
-
----
-
-## 经历与里程碑
-
-### 2026.12｜Hugging Face Agents Course
-
-完成 **Unit 1: Foundations of Agents**，取得 **Fundamentals of Agents** 证书，系统学习 Agent 的基础概念与构建思路。
-
-### 2026.06｜员工地图 Android 应用
-
-使用 Java 与 Gradle 构建 Android 应用，集成高德地图定位与导航 SDK，实践登录、区域缓存、轨迹展示与 API 请求等模块。
-
-### 2023.03｜开启 C++ 学习旅程
-
-在 GitHub 建立 C++ 学习仓库，作为长期学习计划的起点，持续记录语言基础与实践过程。
+- **个人定位**：把业务需求落到可用、稳定、清晰的多端产品中
+- **当前关注**：AI Agent 学习与实践，探索智能能力与真实业务的结合
+- **近期成果**：完成 Hugging Face Agents Course，取得 Fundamentals of Agents 证书
 
 ---
 
-## 代表项目
+## 重点经历
 
-### 员工地图 · [jzapp-master](https://github.com/Crepper1123/jzapp-master)
+### 荆州水韵水务系统
 
-一个面向员工地图场景的 Android 应用，使用 Java 与 Gradle 开发，集成高德地图定位与导航能力，并包含登录、区域缓存、轨迹信息与网络请求等模块。
+面向水务运营与用户服务的一体化多端系统，覆盖管理后台、用户缴费小程序、运营收费与监控平台、后端服务，以及 Android 现场采集端。参与多端界面、业务流程与数据交互开发，连接账户、账单、设备、管网、抄表和现场作业。
 
-`Java`　`Android`　`Gradle`　`Retrofit`　`Gson`　`AMap SDK`
+**管理网站与后端**  
+[Updated-WaterMeterManageSystem](https://github.com/likefireshoot/Updated-WaterMeterManageSystem)
 
-### C++ 学习旅程 · [C-](https://github.com/Crepper1123/C-)
+覆盖水表、用户、员工、抄表、账单、收费、报表、支付与权限服务。  
+`Java 21`　`Spring Boot`　`MyBatis-Plus`　`MySQL`　`JWT`　`RabbitMQ`　`WeChat Pay`
 
-记录 C++ 学习旅程的个人仓库，作为长期学习计划的起点。
+**微信小程序**  
+[wechat-mini-program_xin_gou](https://github.com/likefireshoot/wechat-mini-program_xin_gou)
 
-`C++`　`Learning Notes`
+支持余额查询、充值缴费、账单与用水记录、开户、报修换表、抄表、蓝牙表具、审核与支付。  
+`微信小程序`　`WXML`　`WXSS`　`JavaScript`　`Vant Weapp`　`MobX Mini Program`
+
+**收费与监控平台**  
+[charging-system](https://github.com/likefireshoot/charging-system)
+
+实现地图与设备监测、告警、抄表报表、收费与价格、外勤、员工与角色、日志及发票等模块。  
+`Vue 3`　`Pinia`　`Vuex`　`Element Plus`　`Vant`　`ECharts`　`AMap JSAPI`　`Axios`　`XLSX`　`Nginx`
+
+**Android App**  
+[jzapp-master](https://github.com/Crepper1123/jzapp-master)
+
+实现管网画图、管线与设备采集、地图标注、员工登录、定位与导航。  
+`Java`　`Android`　`Gradle`　`AMap SDK`　`Retrofit`　`Gson`　`Fastjson`
 
 ---
 
-## 认证与荣誉
+## Hugging Face
+
+完成 **Hugging Face Agents Course** 的 **Unit 1: Foundations of Agents**，取得 **Fundamentals of Agents** 证书，持续关注 Agent 基础与真实业务场景的结合。
+
+Hugging Face 主页：[Crepper1123](https://huggingface.co/Crepper1123)
 
 <p align="center">
   <a href="./assets/agents-course-certificate.png">
-    <img src="./assets/agents-course-certificate.png" alt="Certificate of Achievement: Fundamentals of Agents，授予 Crepper1123，日期 2026-12-17" width="760">
+    <img src="./assets/agents-course-certificate.png" alt="Certificate of Achievement: Fundamentals of Agents，授予 Crepper1123，日期 2026-12-17" width="720">
   </a>
 </p>
 
@@ -63,20 +67,6 @@
 
 ---
 
-## 技术与工具
-
-<p>
-  <img src="https://img.shields.io/badge/Java-%232F6F62?style=flat-square&labelColor=%2325292C&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Android-%232F6F62?style=flat-square&labelColor=%2325292C&logo=android&logoColor=white" alt="Android">
-  <img src="https://img.shields.io/badge/Gradle-%232F6F62?style=flat-square&labelColor=%2325292C&logo=gradle&logoColor=white" alt="Gradle">
-  <img src="https://img.shields.io/badge/C%2B%2B-%23C98616?style=flat-square&labelColor=%2325292C&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Retrofit-%23515E61?style=flat-square&labelColor=%2325292C" alt="Retrofit">
-  <img src="https://img.shields.io/badge/Gson-%23515E61?style=flat-square&labelColor=%2325292C" alt="Gson">
-  <img src="https://img.shields.io/badge/AMap%20SDK-%23515E61?style=flat-square&labelColor=%2325292C" alt="AMap SDK">
-</p>
-
----
-
 <p align="center">
-  <sub>保持好奇，做扎实的工程。</sub>
+  <sub>以工程连接业务，以学习拓展边界。</sub>
 </p>

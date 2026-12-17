@@ -1,41 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
   <title id="title">Crepper1123 个人主页横幅</title>
-  <desc id="desc">Crepper1123，在移动开发与 AI Agent 之间，持续学习，也持续构建。</desc>
+  <desc id="desc">白底金边与白色羽毛，钢笔手写 Crepper1123，展示 Web、微信小程序、Android 与 AI Agent 方向。</desc>
 
-  <rect width="1200" height="340" fill="#F8F4E9"/>
+  <defs>
+    <filter id="featherShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="6" dy="8" stdDeviation="7" flood-color="#6D5D3C" flood-opacity="0.13"/>
+    </filter>
+  </defs>
 
-  <rect x="26" y="26" width="1148" height="288" rx="14" fill="none" stroke="#D59A1F" stroke-width="2.5"/>
-  <rect x="38" y="38" width="1124" height="264" rx="9" fill="none" stroke="#EBCB7C" stroke-width="1.5"/>
+  <rect width="1200" height="380" fill="#FDFDFB"/>
+  <rect x="22" y="22" width="1156" height="336" fill="#FFFFFF" stroke="#B88A2F" stroke-width="3"/>
+  <rect x="34" y="34" width="1132" height="312" fill="none" stroke="#E5D2A4" stroke-width="1.5"/>
 
-  <text x="82" y="148" fill="#202426" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif" font-size="88" font-weight="700">Crepper1123</text>
-  <line x1="84" y1="174" x2="184" y2="174" stroke="#D59A1F" stroke-width="6" stroke-linecap="round"/>
-
-  <text x="84" y="228" fill="#4D5A5C" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="27" font-weight="400">在移动开发与 AI Agent 之间，</text>
-  <text x="84" y="267" fill="#4D5A5C" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="27" font-weight="400">持续学习，也持续构建。</text>
-  <text x="84" y="294" fill="#687873" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="17">github.com/Crepper1123</text>
-
-  <path d="M915 96 C966 96 1015 101 1052 126 C1076 151 1090 190 1080 232 C1044 267 994 279 932 258 C879 225 867 151 915 96 Z"
-        fill="none" stroke="#B8CBC4" stroke-width="3"/>
-  <path d="M915 96 C966 96 1015 101 1052 126 C1076 151 1090 190 1080 232"
-        fill="none" stroke="#D59A1F" stroke-width="4" stroke-linecap="round"/>
-
-  <g fill="#F8F4E9" stroke="#D59A1F" stroke-width="4">
-    <circle cx="915" cy="96" r="12"/>
-    <circle cx="1052" cy="126" r="12"/>
-    <circle cx="1080" cy="232" r="12"/>
-    <circle cx="932" cy="258" r="12"/>
-  </g>
-  <g fill="#2F6F62">
-    <circle cx="915" cy="96" r="4"/>
-    <circle cx="1052" cy="126" r="4"/>
-    <circle cx="1080" cy="232" r="4"/>
-    <circle cx="932" cy="258" r="4"/>
+  <g fill="#FFFFFF" stroke="#B88A2F" stroke-width="2">
+    <path d="M600 13 L609 22 L600 31 L591 22 Z"/>
+    <path d="M600 349 L609 358 L600 367 L591 358 Z"/>
+    <path d="M13 190 L22 181 L31 190 L22 199 Z"/>
+    <path d="M1169 190 L1178 181 L1187 190 L1178 199 Z"/>
   </g>
 
-  <g fill="#4D5A5C" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="17">
-    <text x="938" y="88">观察</text>
-    <text x="1052" y="104" text-anchor="middle">推理</text>
-    <text x="1058" y="261" text-anchor="end">构建</text>
-    <text x="933" y="289">迭代</text>
+  <text x="106" y="190" fill="#1C2225" font-family="'French Script MT', 'Edwardian Script ITC', 'Segoe Script', cursive" font-size="138" font-weight="400">Crepper1123</text>
+
+  <path d="M108 240 C238 236 426 237 642 241" fill="none" stroke="#B88A2F" stroke-width="2.4" stroke-linecap="round"/>
+
+  <g transform="translate(648 222)">
+    <path d="M0 9 C8 2 18 0 24 4 L38 18 L24 32 C18 36 8 34 0 27 C5 22 5 14 0 9 Z"
+          fill="#FFFFFF" stroke="#B88A2F" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M38 18 H13" fill="none" stroke="#B88A2F" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="12" cy="18" r="3.2" fill="#FFFFFF" stroke="#B88A2F" stroke-width="2"/>
   </g>
+
+  <text x="108" y="274" fill="#283135" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, 'Microsoft YaHei', serif" font-size="25">Web / 微信小程序 / Android / AI Agent</text>
+  <text x="108" y="310" fill="#6D7774" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="19">荆州水韵水务系统 / 多端工程实践</text>
+  <text x="108" y="336" fill="#9A8965" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15">github.com/Crepper1123</text>
+
+  <g filter="url(#featherShadow)">
+    <path d="M1085 58
+             C1048 43 1002 50 967 76
+             C922 111 890 157 874 207
+             C865 235 862 270 858 315
+             C888 300 924 287 957 272
+             C998 254 1035 225 1058 190
+             C1087 146 1097 103 1085 58 Z"
+          fill="#FFFFFF" stroke="#B88A2F" stroke-width="2.6" stroke-linejoin="round"/>
+
+    <path d="M858 315
+             C898 302 942 284 979 260
+             C1017 235 1047 204 1060 173
+             C1047 203 1014 233 975 255
+             C935 278 895 298 858 315 Z"
+          fill="#E9EFED" opacity="0.85"/>
+  </g>
+
+  <g fill="none" stroke="#C8D1CE" stroke-width="1.5" stroke-linecap="round">
+    <path d="M876 275 Q862 246 863 212"/>
+    <path d="M896 236 Q878 209 874 180"/>
+    <path d="M917 199 Q897 173 892 151"/>
+    <path d="M941 165 Q925 141 916 123"/>
+    <path d="M968 135 Q954 114 946 98"/>
+    <path d="M998 108 Q987 90 978 77"/>
+    <path d="M1031 84 Q1020 71 1012 63"/>
+    <path d="M1062 66 Q1053 59 1047 56"/>
+
+    <path d="M876 275 Q890 290 913 299"/>
+    <path d="M896 236 Q924 262 954 280"/>
+    <path d="M917 199 Q955 232 994 255"/>
+    <path d="M941 165 Q985 200 1027 225"/>
+    <path d="M968 135 Q1014 169 1053 193"/>
+    <path d="M998 108 Q1040 135 1072 154"/>
+    <path d="M1031 84 Q1063 103 1084 114"/>
+    <path d="M1062 66 Q1077 76 1089 84"/>
+  </g>
+
+  <path d="M842 345 C878 301 918 224 968 157 C1007 105 1051 72 1085 58"
+        fill="none" stroke="#B88A2F" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M842 345 C878 301 918 224 968 157 C1007 105 1051 72 1085 58"
+        fill="none" stroke="#F6E8C7" stroke-width="1.1" stroke-linecap="round" opacity="0.9"/>
 </svg>
