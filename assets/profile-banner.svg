@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Crepper1123 个人主页横幅</title>
+  <desc id="desc">Crepper1123，在移动开发与 AI Agent 之间，持续学习，也持续构建。</desc>
+
+  <rect width="1200" height="340" fill="#F8F4E9"/>
+
+  <rect x="26" y="26" width="1148" height="288" rx="14" fill="none" stroke="#D59A1F" stroke-width="2.5"/>
+  <rect x="38" y="38" width="1124" height="264" rx="9" fill="none" stroke="#EBCB7C" stroke-width="1.5"/>
+
+  <text x="82" y="148" fill="#202426" font-family="'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif" font-size="88" font-weight="700">Crepper1123</text>
+  <line x1="84" y1="174" x2="184" y2="174" stroke="#D59A1F" stroke-width="6" stroke-linecap="round"/>
+
+  <text x="84" y="228" fill="#4D5A5C" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="27" font-weight="400">在移动开发与 AI Agent 之间，</text>
+  <text x="84" y="267" fill="#4D5A5C" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="27" font-weight="400">持续学习，也持续构建。</text>
+  <text x="84" y="294" fill="#687873" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="17">github.com/Crepper1123</text>
+
+  <path d="M915 96 C966 96 1015 101 1052 126 C1076 151 1090 190 1080 232 C1044 267 994 279 932 258 C879 225 867 151 915 96 Z"
+        fill="none" stroke="#B8CBC4" stroke-width="3"/>
+  <path d="M915 96 C966 96 1015 101 1052 126 C1076 151 1090 190 1080 232"
+        fill="none" stroke="#D59A1F" stroke-width="4" stroke-linecap="round"/>
+
+  <g fill="#F8F4E9" stroke="#D59A1F" stroke-width="4">
+    <circle cx="915" cy="96" r="12"/>
+    <circle cx="1052" cy="126" r="12"/>
+    <circle cx="1080" cy="232" r="12"/>
+    <circle cx="932" cy="258" r="12"/>
+  </g>
+  <g fill="#2F6F62">
+    <circle cx="915" cy="96" r="4"/>
+    <circle cx="1052" cy="126" r="4"/>
+    <circle cx="1080" cy="232" r="4"/>
+    <circle cx="932" cy="258" r="4"/>
+  </g>
+
+  <g fill="#4D5A5C" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="17">
+    <text x="938" y="88">观察</text>
+    <text x="1052" y="104" text-anchor="middle">推理</text>
+    <text x="1058" y="261" text-anchor="end">构建</text>
+    <text x="933" y="289">迭代</text>
+  </g>
+</svg>
