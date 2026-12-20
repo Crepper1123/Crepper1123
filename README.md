@@ -39,7 +39,7 @@
 `Vue 3`　`Pinia`　`Vuex`　`Element Plus`　`Vant`　`ECharts`　`AMap JSAPI`　`Axios`　`XLSX`　`Nginx`
 
 **Android App**  
-[jzapp-master](https://github.com/Crepper1123/jzapp-master)
+[jzapp-master](https://github.com/Chase-cn/Jz-app)
 
 实现管网画图、管线与设备采集、地图标注、员工登录、定位与导航。  
 `Java`　`Android`　`Gradle`　`AMap SDK`　`Retrofit`　`Gson`　`Fastjson`
