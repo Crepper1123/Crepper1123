@@ -10,7 +10,7 @@
 
 - **个人定位**：把业务需求落到可用、稳定、清晰的多端产品中
 - **当前关注**：AI Agent 学习与实践，探索智能能力与真实业务的结合
-- **近期成果**：完成 Hugging Face Agents Course，取得 Fundamentals of Agents 证书
+- **近期成果**：完成 Hugging Face Agents Course，取得 Fundamentals of Agents 证书:}
 
 ---
 
